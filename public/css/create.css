@@ -1,0 +1,96 @@
+    body {
+        background-color: #f7f9fc;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #2c3e50;
+    }
+
+
+    h1,
+    h2,
+    h3 {
+        text-align: center;
+        font-weight: 700;
+        color: #004aad;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+        position: relative;
+    }
+
+    h1::after,
+    h2::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 4px;
+        background-color: #ffd700;
+        margin: 10px auto 0;
+        border-radius: 2px;
+    }
+
+    form {
+        background-color: #ffffff;
+        max-width: 520px;
+        margin: 0 auto;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+    label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #004aad;
+    }
+
+    input.form-control {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input.form-control:focus {
+        border-color: #004aad;
+        box-shadow: 0 0 5px rgba(0, 74, 173, 0.3);
+        outline: none;
+    }
+
+    button.btn-primary {
+        width: 100%;
+        background-color: #004aad;
+        border: none;
+        color: white;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button.btn-primary:hover {
+        background-color: #003080;
+        transform: translateY(-2px);
+    }
+
+    a {
+        display: block;
+        text-align: center;
+        margin-top: 20px;
+        text-decoration: none;
+        color: #004aad;
+        font-weight: 500;
+        transition: color 0.3s;
+    }
+
+    a:hover {
+        color: #ffd700;
+        text-decoration: underline;
+    }
